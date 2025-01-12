@@ -1,0 +1,16 @@
+```
+version: '3.8'
+services:
+  kafka-consumer:
+    image: zhamri/stiwk3014-kafka-consumer:latest
+    container_name: kafka_consumer_service
+    ports:
+      - "${SERVER_PORT:-5152}:${SERVER_PORT:-5152}"
+    environment:
+      - SERVER_PORT=5152
+      - KAFKA_BOOTSTRAP_SERVERS=100.50.200.200:9092
+      - CONSUMER_GROUP_ID=myGroup
+      - CONSUMER_AUTO_OFFSET_RESET=earliest
+      - KAFKA_TOPIC=stiwk3014-topic
+
+```
