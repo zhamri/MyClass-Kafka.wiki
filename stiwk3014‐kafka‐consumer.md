@@ -1,3 +1,4 @@
+## Docker compose file
 ```yml
 version: '3.8'
 services:
@@ -9,8 +10,12 @@ services:
     environment:
       - SERVER_PORT=5152
       - KAFKA_BOOTSTRAP_SERVERS=100.50.200.200:9092
-      - CONSUMER_GROUP_ID=myGroup
+      - CONSUMER_GROUP_ID=stiwk3014-group1
       - CONSUMER_AUTO_OFFSET_RESET=earliest
       - KAFKA_TOPIC=stiwk3014-topic
+```
 
+## Open browser
+```
+http://localhost:5152/
 ```
