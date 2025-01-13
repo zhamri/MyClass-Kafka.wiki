@@ -19,3 +19,12 @@ services:
 ```
 http://localhost:5152/
 ```
+
+## Open Terminal
+```
+docker exec -it kafka kafka-console-consumer.sh \
+  --bootstrap-server 100.50.200.200:9092 \
+  --topic stiwk3014-topic \
+  --group stiwk3014-group1 \
+  --from-beginning
+```
